@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Large data files (SPHY outputs, NetCDF, maps)
+*.nc
+*.map
+*.tif
+*.tiff
+*.zip
+*.tar*
+*.7z
+
+# SPHY model outputs
+output/
+outputs/
+out/
+o/
+result/
+results/
+*.tss
+*.csv
+BTotY*
+BaserY*
+ETaY*
+ETpY*
+GTotY*
+GrndWY*
+InfilY*
+PrecY*
+QAllY*
+RDTotY*
+RRTotY*
+RTotY*
+RootdY*
+RootrY*
+RootwY*
+STotY*
+SnowSY*
+SnowY*
+SnowrY*
+SubwY*
+TotrY*
+*.map
+
+# But keep these small CSVs
+!obs_dainyor.csv
+!glacier_mb_target.csv
+
+# Temp and cache
+temp/
+tmp/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sensitive config
+.env
+.env.*
+settings.local.json
+*_secret*
+*_token*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
